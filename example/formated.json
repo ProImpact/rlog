@@ -1,0 +1,23 @@
+{
+  "time": "2025-10-19T01:20:36.976902933-04:00",
+  "level": "ERROR",
+  "msg": "error creating the transaction",
+  "request_id": "aqweqasdas0909",
+  "error": {
+    "message": "payment failed",
+    "location": "/home/k8s-server/github-repo/logger/error.go:78",
+    "timestamp": "2025-10-19T01:20:36.976899991-04:00",
+    "metadata": { "user_id": "some_random_user", "location": "US" },
+    "cause": {
+      "message": "insuficient credit",
+      "location": "/home/k8s-server/github-repo/logger/error.go:78",
+      "timestamp": "2025-10-19T01:20:36.976898581-04:00",
+      "cause": {
+        "message": "error closing the database conection",
+        "location": "/home/k8s-server/github-repo/logger/example/logger_test.go:20",
+        "timestamp": "2025-10-19T01:20:36.976892762-04:00",
+        "metadata": { "driver": "postgres" }
+      }
+    }
+  }
+}
